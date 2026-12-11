@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AftabArchive" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/cosmic_bg</item>
+        <item name="android:statusBarColor">@color/cosmic_bg</item>
+        <item name="android:navigationBarColor">@color/cosmic_bg</item>
+        <item name="colorPrimary">@color/cosmic_copper</item>
+        <item name="colorAccent">@color/cosmic_gold</item>
+    </style>
+</resources>

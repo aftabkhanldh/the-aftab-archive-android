@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cosmic_bg">
+
+    <!-- MAIN COSMIC WEBVIEW -->
+    <WebView
+        android:id="@+id/webView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/cosmic_bg" />
+
+    <!-- CUSTOM COSMIC OFFLINE SCREEN -->
+    <LinearLayout
+        android:id="@+id/offlineLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/cosmic_bg"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="32dp"
+        android:visibility="gone">
+
+        <ImageView
+            android:layout_width="96dp"
+            android:layout_height="96dp"
+            android:src="@drawable/ic_launcher_foreground"
+            android:contentDescription="AK Emblem" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:fontFamily="serif"
+            android:text="Signal Lost in the Cosmos"
+            android:textColor="@color/cosmic_ink"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:text="Internet connection check karo aur dobara try karo."
+            android:textColor="@color/cosmic_mute"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/btnRetry"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/btn_gold"
+            android:paddingLeft="28dp"
+            android:paddingRight="28dp"
+            android:text="Reconnect ↻"
+            android:textAllCaps="false"
+            android:textColor="#160C06"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- CINEMATIC NATIVE SPLASH SCREEN -->
+    <RelativeLayout
+        android:id="@+id/splashOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/cosmic_bg">
+
+        <LinearLayout
+            android:id="@+id/splashBrandBox"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="136dp"
+                android:layout_height="136dp"
+                android:src="@drawable/ic_launcher_foreground"
+                android:contentDescription="The Aftab Archive Logo" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:fontFamily="serif"
+                android:letterSpacing="0.16"
+                android:text="THE AFTAB ARCHIVE"
+                android:textColor="@color/cosmic_ink"
+                android:textSize="21sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:fontFamily="monospace"
+                android:letterSpacing="0.18"
+                android:text="A MIND · A UNIVERSE"
+                android:textColor="@color/cosmic_gold"
+                android:textSize="11sp" />
+        </LinearLayout>
+
+        <ProgressBar
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="140dp"
+            android:layout_height="3dp"
+            android:layout_alignParentBottom="true"
+            android:layout_centerHorizontal="true"
+            android:layout_marginBottom="48dp"
+            android:indeterminate="true"
+            android:indeterminateTint="@color/cosmic_gold" />
+    </RelativeLayout>
+</FrameLayout>

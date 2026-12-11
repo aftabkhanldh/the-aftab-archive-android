@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cosmic_bg">#0B0806</color>
+    <color name="cosmic_ink">#F1E9DC</color>
+    <color name="cosmic_gold">#E3AC72</color>
+    <color name="cosmic_copper">#C8743A</color>
+    <color name="cosmic_mute">#A89F90</color>
+</resources>

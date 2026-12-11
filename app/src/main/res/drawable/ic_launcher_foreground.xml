@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Subtle Golden Crest Halo -->
+    <path
+        android:pathData="M 54,19 A 35,35 0 1,1 54,89 A 35,35 0 1,1 54,19 Z"
+        android:strokeWidth="0.9"
+        android:strokeColor="#66E3AC72"
+        android:fillColor="#00000000" />
+
+    <!-- Top Cosmic Spark -->
+    <path
+        android:pathData="M 54,21.5 L 55,24 L 57.5,25 L 55,26 L 54,28.5 L 53,26 L 50.5,25 L 53,24 Z"
+        android:fillColor="#F3C98B" />
+
+    <!-- LETTER A (Classical Serif Monogram) -->
+    <path
+        android:pathData="M 32,56 L 41,31.5 L 50,56"
+        android:strokeWidth="3.3"
+        android:strokeColor="#F5D7A4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M 35.3,48.2 L 46.7,48.2"
+        android:strokeWidth="2.4"
+        android:strokeColor="#E3AC72"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M 29.2,56 L 35.2,56 M 46.8,56 L 52.8,56"
+        android:strokeWidth="2.0"
+        android:strokeColor="#E3AC72"
+        android:strokeLineCap="round" />
+
+    <!-- LETTER K (Classical Serif Monogram) -->
+    <path
+        android:pathData="M 59,31.5 L 59,56"
+        android:strokeWidth="3.3"
+        android:strokeColor="#F5D7A4"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M 59.5,44.8 L 75.5,31.7"
+        android:strokeWidth="3.0"
+        android:strokeColor="#F5D7A4"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M 64.5,40.8 L 76.5,56"
+        android:strokeWidth="3.3"
+        android:strokeColor="#F5D7A4"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M 56.2,31.5 L 62,31.5 M 56.2,56 L 62,56 M 72.5,31.7 L 78.2,31.7 M 73.2,56 L 79.2,56"
+        android:strokeWidth="2.0"
+        android:strokeColor="#E3AC72"
+        android:strokeLineCap="round" />
+
+    <!-- OPEN BOOK BASE (Left & Right Pages with Metallic Gold Gradient) -->
+    <path android:pathData="M 54,66.2 C 46,61.2 36.5,61.2 29,64.2 L 29,74.8 C 36.5,71.8 46,71.8 54,76.8 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="29"
+                android:startY="62"
+                android:endX="54"
+                android:endY="77">
+                <item android:offset="0.0" android:color="#F6D7A3" />
+                <item android:offset="0.6" android:color="#D98B4C" />
+                <item android:offset="1.0" android:color="#B35E28" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <path android:pathData="M 54,66.2 C 62,61.2 71.5,61.2 79,64.2 L 79,74.8 C 71.5,71.8 62,71.8 54,76.8 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="79"
+                android:startY="62"
+                android:endX="54"
+                android:endY="77">
+                <item android:offset="0.0" android:color="#F6D7A3" />
+                <item android:offset="0.6" android:color="#D98B4C" />
+                <item android:offset="1.0" android:color="#B35E28" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Book Hardcover Rim & Spine -->
+    <path
+        android:pathData="M 26.5,66.5 L 26.5,77.2 C 35.5,74.2 45.5,74.5 54,79.2 C 62.5,74.5 72.5,74.2 81.5,77.2 L 81.5,66.5"
+        android:strokeWidth="2.0"
+        android:strokeColor="#C8743A"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M 54,66.2 L 54,77.2"
+        android:strokeWidth="1.2"
+        android:strokeColor="#2A1407" />
+</vector>
